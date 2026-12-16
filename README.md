@@ -37,7 +37,7 @@ Total: **62,154** lines of code across **283** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,913 · **Forks**: 1,042 · **Open issues**: 237 · **Contributors**: 32
+- **Stars**: 11,920 · **Forks**: 1,043 · **Open issues**: 237 · **Contributors**: 32
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **62,154** lines of code across **283** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 9 | 0 | 1 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 18 | 0 | 1 | 0 |
-| last180d | 2026-06-18 | 0 | 0 | 31 | 0 | 10 | 0 |
-| 360d | 2025-12-20 | 0 | 0 | 55 | 3 | 35 | 0 |
-| last720d | 2024-12-25 | 74 | 59 | 80 | 160 | 77 | 1150 |
+| 30d | 2026-11-16 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 9 | 0 | 1 | 0 |
+| 90d | 2026-09-17 | 0 | 0 | 18 | 0 | 1 | 0 |
+| last180d | 2026-06-19 | 0 | 0 | 31 | 0 | 10 | 0 |
+| 360d | 2025-12-21 | 0 | 0 | 55 | 3 | 35 | 0 |
+| last720d | 2024-12-26 | 74 | 59 | 80 | 160 | 77 | 1150 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for pal-mcp-server lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:29:20Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:06:23Z._
